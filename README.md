@@ -67,7 +67,7 @@ DB_PORT=3306
 DB_USER=your_user
 DB_PASSWORD=your_password
 DB_NAME=your_database
-
+```
 
 ## Database Connection 
 The MySQL connection logic is implemented in:
