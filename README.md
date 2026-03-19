@@ -1,1 +1,69 @@
-# business-analyst-case
+# Business Analyst Case
+****
+
+## 📌 Overview
+This project is a Business Analyst case focusing on the analysis of Danish e‑commerce sales data.  
+The objective is to extract business insights from transactional data stored in a MySQL database and translate them into clear, actionable metrics for decision‑making.
+
+The analysis is conducted using Python and Jupyter Notebooks, with a strong emphasis on:
+- Data extraction via SQL
+- Business‑relevant KPIs
+- Clear analytical structure
+- Reproducibility and professional project setup
+
+---
+
+## 🎯 Business Objectives
+The primary goals of this case are to:
+
+- Understand overall sales performance
+- Identify revenue and order trends
+- Analyze customer behavior
+- Support business decisions with data‑driven insights
+
+Typical business questions addressed:
+- How is revenue developing over time?
+- What is the average order value (AOV)?
+- How many customers are repeat buyers?
+- Which periods or segments drive the most value?
+
+---
+
+## 🧱 Project Structure
+
+Business Analyst Case/
+├── src/                # Python source code (database connection, helpers)
+│   ├── init.py
+│   └── db.py
+├── notebooks/          # Jupyter notebooks for analysis
+│   └── analysis.ipynb
+├── sql/                # SQL queries and schema definitions
+├── data/               # Optional local datasets (not committed)
+├── venv/               # Python virtual environment (gitignored)
+├── .env                # Environment variables (gitignored)
+├── .gitignore
+├── README.md
+
+## 🛠️ Tech Stack
+- **Python 3**
+- **MySQL** (remote database)
+- **Jupyter Notebook**
+- **pandas**
+- **mysql‑connector‑python**
+- **python‑dotenv**
+- **Git & GitHub**
+- **VS Code**
+
+---
+
+## 🔐 Configuration
+Database credentials are managed securely using environment variables.
+
+Create a `.env` file in the project root:
+
+```env
+DB_HOST=your_mysql_host
+DB_PORT=3306
+DB_USER=your_user
+DB_PASSWORD=your_password
+DB_NAME=your_database
