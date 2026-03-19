@@ -109,13 +109,12 @@ Clear KPI calculations
 Business‑focused insights
 Professional GitHub repository structure
 
-🚀 How to Run the Project
-Shell
-#Activate virtual environment
-venv\Scripts\Activate
+## 🚀 How to Run the Project
+Activate virtual environment
+``` venv\Scripts\Activate ```
 
 # Install dependencies
-pip install -r requirements.txt
+``` pip install -r requirements.txt ```
 
 # Start Jupyter Notebook
 jupyter notebook
