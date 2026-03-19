@@ -1,0 +1,11 @@
+# Python
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# OS / editor
+.vscode/
+.DS_Store,
