@@ -67,3 +67,58 @@ DB_PORT=3306
 DB_USER=your_user
 DB_PASSWORD=your_password
 DB_NAME=your_database
+
+
+## Database Connection 
+The MySQL connection logic is implemented in:
+** src/db.py **
+
+This separation ensures:
+
+Clean notebook code
+Reusable backend logic
+Secure credential handling
+
+ 
+## Analysis Approach
+
+Connect to the MySQL database
+Extract relevant tables using SQL
+Load data into pandas DataFrames
+Perform exploratory data analysis (EDA)
+Calculate key business KPIs
+Present insights clearly in Jupyter Notebook
+
+
+## Key Metrics (Examples)
+
+Total Revenue
+Number of Orders
+Average Order Value (AOV)
+Unique Customers
+Repeat Customer Rate
+Revenue over Time
+
+## Deliverables
+
+Clean, reproducible Jupyter Notebook
+Clear KPI calculations
+Business‑focused insights
+Professional GitHub repository structure
+
+🚀 How to Run the Project
+Shell
+#Activate virtual environment
+venv\Scripts\Activate
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Start Jupyter Notebook
+jupyter notebook
+
+Open notebooks/analysis.ipynb to view the analysis.
+
+## 👤 Author
+Michael Schannong
+Business Analyst Case Project
