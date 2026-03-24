@@ -3,7 +3,7 @@
 venv/
 __pycache__/
 .ipynb_checkpoints/
-_case
+_case/
 
 # Environment variables
 .env
