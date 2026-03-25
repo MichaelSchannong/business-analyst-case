@@ -1,0 +1,127 @@
+table 'netassist_dk_db_testDB analytics_customer_usage'
+	lineageTag: 35396d45-a988-4893-a144-a0bb54cc1b21
+
+	measure 'Total Logins' =
+			
+			SUM ( 'netassist_dk_db_testDB analytics_customer_usage'[logins])
+		formatString: 0
+		displayFolder: KPI
+		lineageTag: 06473ab0-7e73-41db-9d4d-518d04d30316
+
+	measure 'Active Customers' =
+			
+			DISTINCTCOUNT ('netassist_dk_db_testDB analytics_customer_usage'[customer_id])
+		formatString: 0
+		displayFolder: KPI
+		lineageTag: 6065731f-b623-4b54-b492-d9364ee445ee
+
+	measure 'Avg Logins per Customer' =
+			
+			DIVIDE ( [Total Logins], [Active Customers] )
+		displayFolder: KPI
+		lineageTag: 1a8dbb3a-965c-451f-b788-61156db68a04
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Stable Customers' =
+			
+			CALCULATE (
+			    DISTINCTCOUNT ( 'netassist_dk_db_testDB analytics_customer_usage'[customer_id]),
+			    'netassist_dk_db_testDB analytics_customer_usage'[customer_stability] = "Stable"
+			)
+		formatString: 0
+		displayFolder: KPI
+		lineageTag: fca4fabe-292d-43d5-ba3b-af912af8ff3d
+
+	measure 'Volatile Customers' =
+			
+			CALCULATE (
+			    DISTINCTCOUNT ( 'netassist_dk_db_testDB analytics_customer_usage'[customer_id] ),
+			    'netassist_dk_db_testDB analytics_customer_usage'[customer_stability] = "Volatile"
+			)
+		formatString: 0
+		displayFolder: KPI
+		lineageTag: 28e86800-b739-4b12-8935-1cf403483faa
+
+	column customer_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 09007719-d891-44fd-bfc9-3cc5f45b1ac1
+		summarizeBy: sum
+		sourceColumn: customer_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column month
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: fb54014e-2bb8-45e4-af39-dae350a7b764
+		summarizeBy: none
+		sourceColumn: month
+
+		variation Variation
+			isDefault
+			relationship: 897e2e3a-9a77-4115-9fba-fbe4596e76a1
+			defaultHierarchy: LocalDateTable_d1ef49da-b684-4e3a-85cc-9c26ce28531d.Datohierarki
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column logins
+		dataType: int64
+		formatString: 0
+		lineageTag: 43801490-b80b-4d88-beb2-a7fb19936dc0
+		summarizeBy: sum
+		sourceColumn: logins
+
+		annotation SummarizationSetBy = Automatic
+
+	column active_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 7ccf249f-b084-4640-9b70-c42ad343c420
+		summarizeBy: sum
+		sourceColumn: active_days
+
+		annotation SummarizationSetBy = Automatic
+
+	column avg_logins_12m
+		dataType: double
+		lineageTag: 08a51528-88a0-4091-9a6f-0b17d21b0abb
+		summarizeBy: sum
+		sourceColumn: avg_logins_12m
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column std_logins
+		dataType: double
+		lineageTag: 69885aff-8511-4569-8530-a83c72bd2729
+		summarizeBy: sum
+		sourceColumn: std_logins
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column customer_stability
+		dataType: string
+		lineageTag: fb64bffc-1266-423a-bf02-cf47da4c0e3d
+		summarizeBy: none
+		sourceColumn: customer_stability
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'netassist_dk_db_testDB analytics_customer_usage' = m
+		mode: import
+		source =
+				let
+				    Source = MySQL.Database("mysql72.unoeuro.com", "netassist_dk_db_testDB", [ReturnSingleDatabase=true]),
+				    netassist_dk_db_testDB_analytics_customer_usage = Source{[Schema="netassist_dk_db_testDB",Item="analytics_customer_usage"]}[Data]
+				in
+				    netassist_dk_db_testDB_analytics_customer_usage
+
+	annotation PBI_ResultType = Table
+

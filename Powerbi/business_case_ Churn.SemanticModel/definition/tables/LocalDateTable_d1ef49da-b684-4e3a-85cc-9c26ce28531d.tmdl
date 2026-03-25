@@ -1,0 +1,116 @@
+table LocalDateTable_d1ef49da-b684-4e3a-85cc-9c26ce28531d
+	isHidden
+	showAsVariationsOnly
+	lineageTag: 9375c61d-9e92-4771-9df3-1beb36147582
+
+	column Date
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		lineageTag: 610845da-dc0d-485b-9167-c5e773cb5360
+		dataCategory: PaddedDateTableDates
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		annotation SummarizationSetBy = User
+
+	column År = YEAR([Date])
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: fdb56eed-6d42-481c-90b6-d00ab22a7a66
+		dataCategory: Years
+		summarizeBy: none
+
+		annotation SummarizationSetBy = User
+
+		annotation TemplateId = Year
+
+	column MonthNo = MONTH([Date])
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d22e7d63-5f77-4a4d-b77d-f4bc6694b41f
+		dataCategory: MonthOfYear
+		summarizeBy: none
+
+		annotation SummarizationSetBy = User
+
+		annotation TemplateId = MonthNumber
+
+	column Måned = FORMAT([Date], "MMMM")
+		dataType: string
+		isHidden
+		lineageTag: dc94d92d-f455-4ba6-9aba-06eb2b52f282
+		dataCategory: Months
+		summarizeBy: none
+		sortByColumn: MonthNo
+
+		annotation SummarizationSetBy = User
+
+		annotation TemplateId = Month
+
+	column QuarterNo = INT(([MonthNo] + 2) / 3)
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 5ab102a0-9d81-476f-9544-40ea622634ab
+		dataCategory: QuarterOfYear
+		summarizeBy: none
+
+		annotation SummarizationSetBy = User
+
+		annotation TemplateId = QuarterNumber
+
+	column Kvartal = "Qtr " & [QuarterNo]
+		dataType: string
+		isHidden
+		lineageTag: 58982b89-f708-4381-bfe0-4a95a65858df
+		dataCategory: Quarters
+		summarizeBy: none
+		sortByColumn: QuarterNo
+
+		annotation SummarizationSetBy = User
+
+		annotation TemplateId = Quarter
+
+	column Dag = DAY([Date])
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 288e905e-ec0e-43e1-b471-97c4ddd09267
+		dataCategory: DayOfMonth
+		summarizeBy: none
+
+		annotation SummarizationSetBy = User
+
+		annotation TemplateId = Day
+
+	hierarchy Datohierarki
+		lineageTag: 501e889b-b76b-494f-b229-afaf023b38cf
+
+		level År
+			lineageTag: 81b3f80b-0e90-4c65-a17b-4606e10b4664
+			column: År
+
+		level Kvartal
+			lineageTag: 31fe8a7d-f317-42eb-abb5-35bdd89eb8a8
+			column: Kvartal
+
+		level Måned
+			lineageTag: 87df18d6-62a8-42c3-afdf-db10dbfe5ee6
+			column: Måned
+
+		level Dag
+			lineageTag: a14eba0c-fe93-440b-a39a-5263fe221f09
+			column: Dag
+
+		annotation TemplateId = DateHierarchy
+
+	partition LocalDateTable_d1ef49da-b684-4e3a-85cc-9c26ce28531d = calculated
+		mode: import
+		source = Calendar(Date(Year(MIN('netassist_dk_db_testDB analytics_customer_usage'[month])), 1, 1), Date(Year(MAX('netassist_dk_db_testDB analytics_customer_usage'[month])), 12, 31))
+
+	annotation __PBI_LocalDateTable = true
+

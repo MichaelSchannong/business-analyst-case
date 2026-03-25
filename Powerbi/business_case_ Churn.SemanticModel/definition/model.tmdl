@@ -1,0 +1,20 @@
+model Model
+	culture: da-DK
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: da-DK
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["netassist_dk_db_testDB analytics_customer_usage"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table 'netassist_dk_db_testDB analytics_customer_usage'
+ref table DateTableTemplate_e2550b1e-be1d-4202-a448-3acf6b9787f0
+ref table LocalDateTable_d1ef49da-b684-4e3a-85cc-9c26ce28531d
+
+ref cultureInfo da-DK
+

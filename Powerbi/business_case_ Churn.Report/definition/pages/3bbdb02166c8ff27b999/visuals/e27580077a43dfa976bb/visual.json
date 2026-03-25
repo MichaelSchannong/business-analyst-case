@@ -1,0 +1,77 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "e27580077a43dfa976bb",
+  "position": {
+    "x": 1089,
+    "y": 498,
+    "z": 7,
+    "height": 222,
+    "width": 173,
+    "tabOrder": 7
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "netassist_dk_db_testDB analytics_customer_usage"
+                    }
+                  },
+                  "Property": "customer_stability"
+                }
+              },
+              "queryRef": "netassist_dk_db_testDB analytics_customer_usage.customer_stability",
+              "nativeQueryRef": "customer_stability",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "data": [
+        {
+          "properties": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Basic'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {}
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "cee6fdd72d8c1c065bac",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "netassist_dk_db_testDB analytics_customer_usage"
+              }
+            },
+            "Property": "customer_stability"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
+}

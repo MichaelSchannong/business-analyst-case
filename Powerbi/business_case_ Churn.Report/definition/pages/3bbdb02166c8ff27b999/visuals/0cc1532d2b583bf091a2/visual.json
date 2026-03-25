@@ -1,0 +1,74 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "0cc1532d2b583bf091a2",
+  "position": {
+    "x": 931.79331306990889,
+    "y": 10.699088145896656,
+    "z": 3,
+    "height": 89.483282674772042,
+    "width": 314.16413373860183,
+    "tabOrder": 3
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "netassist_dk_db_testDB analytics_customer_usage"
+                    }
+                  },
+                  "Property": "Stable Customers"
+                }
+              },
+              "queryRef": "netassist_dk_db_testDB analytics_customer_usage.Stable Customers",
+              "nativeQueryRef": "Stable Customers"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "netassist_dk_db_testDB analytics_customer_usage"
+                  }
+                },
+                "Property": "Stable Customers"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "a6b93a8ccb716e4ef6e5",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "netassist_dk_db_testDB analytics_customer_usage"
+              }
+            },
+            "Property": "Stable Customers"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

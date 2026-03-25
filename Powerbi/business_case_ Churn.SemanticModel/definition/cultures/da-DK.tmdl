@@ -1,0 +1,1853 @@
+cultureInfo da-DK
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "netassist_dk_db_testDB_analytics_customer_usage": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "netassist_dk_db_testDB analytics_customer_usage": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage.customer_id": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage",
+			          "ConceptualProperty": "customer_id"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "customer id": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "customer_id": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "customer": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "customer identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "customer identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "customer identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "client": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "consumer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "user": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "buyer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "patron": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "purchaser": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "shopper": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage.month": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage",
+			          "ConceptualProperty": "month"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "month": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        },
+			        {
+			          "mth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage.month.datohierarki": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage",
+			          "VariationSource": "month",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Datohierarki"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "datohierarki": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage.month.år": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage",
+			          "VariationSource": "month",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Datohierarki",
+			          "HierarchyLevel": "År"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "år": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "month år": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "mth år": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage.month.kvartal": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage",
+			          "VariationSource": "month",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Datohierarki",
+			          "HierarchyLevel": "Kvartal"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kvartal": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "month kvartal": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "mth kvartal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage.month.måned": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage",
+			          "VariationSource": "month",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Datohierarki",
+			          "HierarchyLevel": "Måned"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "måned": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "month måned": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "mth måned": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage.month.dag": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage",
+			          "VariationSource": "month",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Datohierarki",
+			          "HierarchyLevel": "Dag"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dag": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "month dag": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "mth dag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage.login": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage",
+			          "ConceptualProperty": "logins"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "login": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage.active_day": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage",
+			          "ConceptualProperty": "active_days"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "active day": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "active_days": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage.avg_logins_1_2m": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage",
+			          "ConceptualProperty": "avg_logins_12m"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "avg logins 1 2m": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "avg login 1 2m": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "avg_logins_12m": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "average login 1 2m": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage.std_login": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage",
+			          "ConceptualProperty": "std_logins"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "std login": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "std_logins": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage.customer_stability": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage",
+			          "ConceptualProperty": "customer_stability"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "customer stability": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "customer_stability": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "stability": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "client stability": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "consumer stability": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "user stability": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "buyer stability": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "patron stability": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "purchaser stability": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "shopper stability": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "customer constancy": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "customer steadiness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "customer firmness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage.total_logins": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage",
+			          "ConceptualProperty": "Total Logins"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total logins": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "logins": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "aggregate login": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "overall login": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage.active_customers": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage",
+			          "ConceptualProperty": "Active Customers"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "active customers": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "customers": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "active clientele": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "active patron": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "active client": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "active consumer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "active punter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "clientele": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "patron": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "client": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "consumer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "punter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage.avg_logins_per_customer": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage",
+			          "ConceptualProperty": "Avg Logins per Customer"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "avg logins per customer": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "avg login per client": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "avg login per consumer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "avg login per user": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "avg login per buyer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "avg login per patron": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "avg login per purchaser": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "avg login per shopper": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "average login per customer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "Avg Logins": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage.stable_customers": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage",
+			          "ConceptualProperty": "Stable Customers"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "stable customers": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "customers": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "stable clientele": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "stable patron": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "stable client": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "stable consumer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "stable punter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "clientele": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "patron": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "client": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "consumer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "punter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage.volatile_customers": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage",
+			          "ConceptualProperty": "Volatile Customers"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "volatile customers": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "customers": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "volatile clientele": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "volatile patron": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "volatile client": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "volatile consumer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "volatile punter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "clientele": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "patron": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "client": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "consumer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "punter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "netassist_dk_db_testDB_analytics_customer_usage_has_customer_id": {
+			      "Binding": {
+			        "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "netassist_dk_db_testDB_analytics_customer_usage": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage"
+			          }
+			        },
+			        "netassist_dk_db_testDB_analytics_customer_usage.customer_id": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage.customer_id"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage"
+			            },
+			            "Object": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.customer_id"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "netassist_dk_db_testDB_analytics_customer_usages_have_customer_ids"
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage_has_month": {
+			      "Binding": {
+			        "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "netassist_dk_db_testDB_analytics_customer_usage": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage"
+			          }
+			        },
+			        "netassist_dk_db_testDB_analytics_customer_usage.month": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage.month"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage"
+			            },
+			            "Object": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.month"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "netassist_dk_db_testDB_analytics_customer_usages_have_months"
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage_has_login": {
+			      "Binding": {
+			        "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "netassist_dk_db_testDB_analytics_customer_usage": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage"
+			          }
+			        },
+			        "netassist_dk_db_testDB_analytics_customer_usage.login": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage.login"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage"
+			            },
+			            "Object": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.login"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "netassist_dk_db_testDB_analytics_customer_usages_have_logins"
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage_has_active_day": {
+			      "Binding": {
+			        "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "netassist_dk_db_testDB_analytics_customer_usage": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage"
+			          }
+			        },
+			        "netassist_dk_db_testDB_analytics_customer_usage.active_day": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage.active_day"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage"
+			            },
+			            "Object": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.active_day"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "netassist_dk_db_testDB_analytics_customer_usages_have_active_days"
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage_has_avg_logins_1_2m": {
+			      "Binding": {
+			        "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "netassist_dk_db_testDB_analytics_customer_usage": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage"
+			          }
+			        },
+			        "netassist_dk_db_testDB_analytics_customer_usage.avg_logins_1_2m": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage.avg_logins_1_2m"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage"
+			            },
+			            "Object": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.avg_logins_1_2m"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "netassist_dk_db_testDB_analytics_customer_usages_have_avg_logins_1_2ms"
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage_has_std_login": {
+			      "Binding": {
+			        "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "netassist_dk_db_testDB_analytics_customer_usage": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage"
+			          }
+			        },
+			        "netassist_dk_db_testDB_analytics_customer_usage.std_login": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage.std_login"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage"
+			            },
+			            "Object": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.std_login"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "netassist_dk_db_testDB_analytics_customer_usages_have_std_logins"
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage_has_customer_stability": {
+			      "Binding": {
+			        "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "netassist_dk_db_testDB_analytics_customer_usage": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage"
+			          }
+			        },
+			        "netassist_dk_db_testDB_analytics_customer_usage.customer_stability": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage.customer_stability"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage"
+			            },
+			            "Object": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.customer_stability"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "netassist_dk_db_testDB_analytics_customer_usages_have_customer_stabilities"
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage_has_total_logins": {
+			      "Binding": {
+			        "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "netassist_dk_db_testDB_analytics_customer_usage": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage"
+			          }
+			        },
+			        "netassist_dk_db_testDB_analytics_customer_usage.total_logins": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage.total_logins"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage"
+			            },
+			            "Object": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.total_logins"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "netassist_dk_db_testDB_analytics_customer_usages_have_total_logins"
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage_has_active_customers": {
+			      "Binding": {
+			        "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "netassist_dk_db_testDB_analytics_customer_usage": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage"
+			          }
+			        },
+			        "netassist_dk_db_testDB_analytics_customer_usage.active_customers": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage.active_customers"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage"
+			            },
+			            "Object": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.active_customers"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "netassist_dk_db_testDB_analytics_customer_usages_have_active_customers"
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage_has_avg_logins_per_customer": {
+			      "Binding": {
+			        "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "netassist_dk_db_testDB_analytics_customer_usage": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage"
+			          }
+			        },
+			        "netassist_dk_db_testDB_analytics_customer_usage.avg_logins_per_customer": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage.avg_logins_per_customer"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage"
+			            },
+			            "Object": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.avg_logins_per_customer"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "netassist_dk_db_testDB_analytics_customer_usages_have_avg_logins_per_customer"
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage_has_stable_customers": {
+			      "Binding": {
+			        "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "netassist_dk_db_testDB_analytics_customer_usage": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage"
+			          }
+			        },
+			        "netassist_dk_db_testDB_analytics_customer_usage.stable_customers": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage.stable_customers"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage"
+			            },
+			            "Object": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.stable_customers"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "netassist_dk_db_testDB_analytics_customer_usages_have_stable_customers"
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage_has_volatile_customers": {
+			      "Binding": {
+			        "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "netassist_dk_db_testDB_analytics_customer_usage": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage"
+			          }
+			        },
+			        "netassist_dk_db_testDB_analytics_customer_usage.volatile_customers": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage.volatile_customers"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage"
+			            },
+			            "Object": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.volatile_customers"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "netassist_dk_db_testDB_analytics_customer_usages_have_volatile_customers"
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage_month_has_datohierarki": {
+			      "Binding": {
+			        "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "netassist_dk_db_testDB_analytics_customer_usage.month": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage.month"
+			          }
+			        },
+			        "netassist_dk_db_testDB_analytics_customer_usage.month.datohierarki": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage.month.datohierarki"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.month"
+			            },
+			            "Object": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.month.datohierarki"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "months_have_datohierarkis"
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage_month_datohierarki_has_netassist_dk_db_testDB_analytics_customer_usage_month_år": {
+			      "Binding": {
+			        "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "netassist_dk_db_testDB_analytics_customer_usage.month.datohierarki": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage.month.datohierarki"
+			          }
+			        },
+			        "netassist_dk_db_testDB_analytics_customer_usage.month.år": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage.month.år"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.month.datohierarki"
+			            },
+			            "Object": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.month.år"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "datohierarkis_have_års"
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage_month_datohierarki_has_netassist_dk_db_testDB_analytics_customer_usage_month_kvartal": {
+			      "Binding": {
+			        "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "netassist_dk_db_testDB_analytics_customer_usage.month.datohierarki": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage.month.datohierarki"
+			          }
+			        },
+			        "netassist_dk_db_testDB_analytics_customer_usage.month.kvartal": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage.month.kvartal"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.month.datohierarki"
+			            },
+			            "Object": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.month.kvartal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "datohierarkis_have_kvartals"
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage_month_datohierarki_has_netassist_dk_db_testDB_analytics_customer_usage_month_måned": {
+			      "Binding": {
+			        "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "netassist_dk_db_testDB_analytics_customer_usage.month.datohierarki": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage.month.datohierarki"
+			          }
+			        },
+			        "netassist_dk_db_testDB_analytics_customer_usage.month.måned": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage.month.måned"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.month.datohierarki"
+			            },
+			            "Object": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.month.måned"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "datohierarkis_have_måneds"
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage_month_datohierarki_has_netassist_dk_db_testDB_analytics_customer_usage_month_dag": {
+			      "Binding": {
+			        "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "netassist_dk_db_testDB_analytics_customer_usage.month.datohierarki": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage.month.datohierarki"
+			          }
+			        },
+			        "netassist_dk_db_testDB_analytics_customer_usage.month.dag": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage.month.dag"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.month.datohierarki"
+			            },
+			            "Object": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.month.dag"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "datohierarkis_have_dag"
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage_month_år_has_netassist_dk_db_testDB_analytics_customer_usage_month_kvartal": {
+			      "Binding": {
+			        "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "netassist_dk_db_testDB_analytics_customer_usage.month.år": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage.month.år"
+			          }
+			        },
+			        "netassist_dk_db_testDB_analytics_customer_usage.month.kvartal": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage.month.kvartal"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.month.år"
+			            },
+			            "Object": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.month.kvartal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "års_have_kvartals"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.month.kvartal"
+			            },
+			            "Object": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.month.år"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "kvartals_have_års"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.month.kvartal"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.month.år"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "kvartals_are_in_års"
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage_month_kvartal_has_netassist_dk_db_testDB_analytics_customer_usage_month_måned": {
+			      "Binding": {
+			        "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "netassist_dk_db_testDB_analytics_customer_usage.month.kvartal": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage.month.kvartal"
+			          }
+			        },
+			        "netassist_dk_db_testDB_analytics_customer_usage.month.måned": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage.month.måned"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.month.kvartal"
+			            },
+			            "Object": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.month.måned"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "kvartals_have_måneds"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.month.måned"
+			            },
+			            "Object": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.month.kvartal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "måneds_have_kvartals"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.month.måned"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.month.kvartal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "måneds_are_in_kvartals"
+			        }
+			      ]
+			    },
+			    "netassist_dk_db_testDB_analytics_customer_usage_month_måned_has_netassist_dk_db_testDB_analytics_customer_usage_month_dag": {
+			      "Binding": {
+			        "ConceptualEntity": "netassist_dk_db_testDB analytics_customer_usage"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "netassist_dk_db_testDB_analytics_customer_usage.month.måned": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage.month.måned"
+			          }
+			        },
+			        "netassist_dk_db_testDB_analytics_customer_usage.month.dag": {
+			          "Target": {
+			            "Entity": "netassist_dk_db_testDB_analytics_customer_usage.month.dag"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.month.måned"
+			            },
+			            "Object": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.month.dag"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "måneds_have_dag"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.month.dag"
+			            },
+			            "Object": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.month.måned"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dag_have_måneds"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.month.dag"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "netassist_dk_db_testDB_analytics_customer_usage.month.måned"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dag_are_in_måneds"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

@@ -1,0 +1,173 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "69658023c2f28b0260b6",
+  "position": {
+    "x": 36.960486322188451,
+    "y": 497.99392097264439,
+    "z": 6,
+    "height": 221.76291793313072,
+    "width": 1052.4012158054711,
+    "tabOrder": 6
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Columns": {
+          "projections": [
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "PropertyVariationSource": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "netassist_dk_db_testDB analytics_customer_usage"
+                            }
+                          },
+                          "Name": "Variation",
+                          "Property": "month"
+                        }
+                      },
+                      "Hierarchy": "Datohierarki"
+                    }
+                  },
+                  "Level": "År"
+                }
+              },
+              "queryRef": "netassist_dk_db_testDB analytics_customer_usage.month.Variation.Datohierarki.År",
+              "nativeQueryRef": "month År",
+              "active": true
+            }
+          ]
+        },
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "netassist_dk_db_testDB analytics_customer_usage"
+                    }
+                  },
+                  "Property": "customer_id"
+                }
+              },
+              "queryRef": "netassist_dk_db_testDB analytics_customer_usage.customer_id",
+              "nativeQueryRef": "customer_id",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "netassist_dk_db_testDB analytics_customer_usage"
+                    }
+                  },
+                  "Property": "Avg Logins per Customer"
+                }
+              },
+              "queryRef": "netassist_dk_db_testDB analytics_customer_usage.Avg Logins per Customer",
+              "nativeQueryRef": "Avg Logins",
+              "displayName": "Avg Logins"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "netassist_dk_db_testDB analytics_customer_usage"
+                    }
+                  },
+                  "Property": "Total Logins"
+                }
+              },
+              "queryRef": "netassist_dk_db_testDB analytics_customer_usage.Total Logins",
+              "nativeQueryRef": "Total Logins"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "bde807097df962167957",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "netassist_dk_db_testDB analytics_customer_usage"
+              }
+            },
+            "Property": "customer_id"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "43c63dccb222f0c09b32",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "netassist_dk_db_testDB analytics_customer_usage"
+              }
+            },
+            "Property": "Avg Logins per Customer"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "93aa31a3e1a3d15b5cb2",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "netassist_dk_db_testDB analytics_customer_usage"
+              }
+            },
+            "Property": "Total Logins"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "9b5b70e9d509459bce9d",
+        "field": {
+          "HierarchyLevel": {
+            "Expression": {
+              "Hierarchy": {
+                "Expression": {
+                  "PropertyVariationSource": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "netassist_dk_db_testDB analytics_customer_usage"
+                      }
+                    },
+                    "Name": "Variation",
+                    "Property": "month"
+                  }
+                },
+                "Hierarchy": "Datohierarki"
+              }
+            },
+            "Level": "År"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+relationship 897e2e3a-9a77-4115-9fba-fbe4596e76a1
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'netassist_dk_db_testDB analytics_customer_usage'.month
+	toColumn: LocalDateTable_d1ef49da-b684-4e3a-85cc-9c26ce28531d.Date
+
