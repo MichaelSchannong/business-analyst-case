@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "business_case_ Churn"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "75b1b17a-106b-4c40-9a09-aae4854fdbfc"
+  }
+}

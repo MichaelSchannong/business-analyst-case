@@ -1,0 +1,9 @@
+expression MySqlServer = "localhost" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 4ee48d8a-17f5-417d-a38c-afea2e929cdd
+
+	annotation PBI_ResultType = Text
+
+expression MySqlDatabase = "churn_demo" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: f95b3fae-79e6-4958-88ff-9583a4f8bd83
+
+	annotation PBI_ResultType = Text

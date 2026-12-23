@@ -1,0 +1,17 @@
+
+# Python
+venv/
+__pycache__/
+.ipynb_checkpoints/
+_case/
+
+# Environment variables
+.env
+
+# OS / editor
+.vscode/
+.DS_Store,
+
+# Power BI local files and data cache
+**/.pbi/localSettings.json
+**/.pbi/cache.abf

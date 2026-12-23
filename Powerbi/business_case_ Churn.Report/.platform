@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "business_case_ Churn"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "7b934be9-e209-459f-8ae6-1afe7dfaa8ff"
+  }
+}
