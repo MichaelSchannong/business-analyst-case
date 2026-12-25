@@ -47,6 +47,18 @@ The project follows a structured analytical workflow:
 
 All steps are documented in the notebooks in `notebooks/`.
 
+## Mappestruktur
+
+| Mappe | Område | Indhold |
+|---|---|---|
+| `data/` | Data | Kildedata som CSV-filer. Rå data ændres ikke. |
+| `sql/` | SQL | Scripts til MySQL: tabeller og views |
+| `notebooks/` | Analyse | Python-notebooks. Start med `00_oversigt.ipynb`. |
+| `src/` | Kode | Hjælpefunktioner, fx databaseforbindelse (`db.py`) |
+| `Powerbi/` | Power BI | Rapport og semantisk model (`.pbip`) |
+
+Kør i denne rækkefølge: SQL, derefter analyse, til sidst Power BI.
+
 ## Deliverables
 - Reproducible analytics pipeline
 - Business-focused insights
